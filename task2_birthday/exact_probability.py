@@ -1,4 +1,3 @@
-# AI assistance (A7/A8) declared — see Generative AI Declaration.
 """Task 2: Exact birthday probability and smallest group size with P > 0.5."""
 
 import math
