@@ -1,4 +1,4 @@
-# AI assistance (A7/A8) declared
+
 """500-trial birthday coincidence simulation for a group of 23 people."""
 
 import math
@@ -40,4 +40,3 @@ def run_simulation() -> None:
 
 if __name__ == "__main__":
     run_simulation()
-    
