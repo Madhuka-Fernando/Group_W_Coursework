@@ -1,4 +1,3 @@
-# AI assistance (A7/A8) declared
 """Generate exact and simulated birthday probabilities for group sizes 1 to 60."""
 
 import csv
