@@ -1,4 +1,3 @@
-
 """500-trial birthday coincidence simulation for a group of 23 people."""
 
 import math
